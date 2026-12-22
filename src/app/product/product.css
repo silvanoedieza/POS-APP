@@ -1,0 +1,55 @@
+.container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.product-form {
+  width: 250px;
+}
+
+.form-group {
+  margin-bottom: 12px;
+  background: #e5e9ed;
+  padding: 8px;
+  border-radius: 3px;
+}
+
+label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+}
+
+button {
+  background: #0875c9;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+table {
+  width: 60%;
+  margin-top: 15px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  font-size: 13px;
+}
+
+th {
+  font-weight: normal;
+}
